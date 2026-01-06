@@ -1,10 +1,9 @@
-import Home from "@/components/home/Home";
-import React from "react";
 
+import PortfolioPage from "@/components/HomePage/HomePage";
 const HomePage = () => {
   return (
     <div>
-      <Home />
+      <PortfolioPage></PortfolioPage>
     </div>
   );
 };
