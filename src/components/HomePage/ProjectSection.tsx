@@ -14,14 +14,14 @@ const ProjectSection = () => {
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
                 {[
-                    {
-                        title: "Cleanbubble",
-                        desc: "A full-stack web app for booking and managing cleaning services across residential, commercial,and industrial sectors.Designed for users to easily schedule cleanings, make secure payments.",
-                        tags: "NextJs | ShadCn | Redux | TypeScript | NodeJs | Express | MongoDB",
-                        img: "https://i.ibb.co.com/M55PsvGK/Screenshot-2026-01-06-110054.png",
-                        url: "https://moemin-frontend-nextjs.vercel.app",
-                        git: "https://github.com/arafat717/cleanbubble-frontend"
-                    },
+                    // {
+                    //     title: "Cleanbubble",
+                    //     desc: "A full-stack web app for booking and managing cleaning services across residential, commercial,and industrial sectors.Designed for users to easily schedule cleanings, make secure payments.",
+                    //     tags: "NextJs | ShadCn | Redux | TypeScript | NodeJs | Express | MongoDB",
+                    //     img: "https://i.ibb.co.com/M55PsvGK/Screenshot-2026-01-06-110054.png",
+                    //     url: "https://moemin-frontend-nextjs.vercel.app",
+                    //     git: "https://github.com/arafat717/cleanbubble-frontend"
+                    // },
                     {
                         title: "CREATIVELAVZ",
                         desc: "Unlock your creative potential with our comprehensive courses, expert mentorship, and industry-leading resources designed to accelerate your growth journey.",
