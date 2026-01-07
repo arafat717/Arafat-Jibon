@@ -23,7 +23,7 @@ const ProjectSection = () => {
                     //     git: "https://github.com/arafat717/cleanbubble-frontend"
                     // },
                     {
-                        title: "CREATIVELAVZ",
+                        title: "COURSELAVZ",
                         desc: "Unlock your creative potential with our comprehensive courses, expert mentorship, and industry-leading resources designed to accelerate your growth journey.",
                         tags: "NextJs | Tailwind Css | Redux | TypeScript | NodeJs | Express | MongoDB",
                         img: "https://i.ibb.co.com/fVDkxy7Z/Screenshot-2026-01-06-111918.png",
